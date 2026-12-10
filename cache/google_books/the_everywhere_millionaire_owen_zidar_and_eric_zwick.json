@@ -1,0 +1,279 @@
+{
+  "kind": "books#volumes",
+  "totalItems": 3,
+  "items": [
+    {
+      "kind": "books#volume",
+      "id": "eJOhEQAAQBAJ",
+      "etag": "bAiqPVB/z7o",
+      "selfLink": "https://www.googleapis.com/books/v1/volumes/eJOhEQAAQBAJ",
+      "volumeInfo": {
+        "title": "The Everywhere Millionaire",
+        "subtitle": "Who Is Really Rich in America and How They Got There",
+        "authors": [
+          "Owen Zidar",
+          "Eric Zwick"
+        ],
+        "publisher": "Henry Holt and Company",
+        "publishedDate": "2026-09-15",
+        "description": "From two leading economists comes a groundbreaking new portrait of the hidden fortunes of Main Street business owners\u2014ordinary Americans who built extraordinary wealth and are quietly rewriting the rules of money and power. Most people think the path to great wealth runs through Wall Street or Silicon Valley. We\u2019re told you must be a Zuckerberg, a Musk, or a Jamie Dimon to get rich. But this story is wrong. Drawing on unprecedented data from a decade of research and vivid real-life stories of entrepreneurs\u2014from a self-made hot-dog stand billionaire to the heirs of an auto dealer\u2014Zidar and Zwick reveal a surprising truth: prosperity is more attainable, more widely distributed, and closer to home than we imagine. A multitude of Americans have built staggering fortunes by running often unglamorous businesses far from the spotlight. A quiet revolution in the business world\u2014the rise of \u201cpass-through\u201d firms like S-corporations and partnerships\u2014supercharged this wealth, channeling vast income directly to business owners rather than traditional corporations. Part economic detective story, part roadmap to riches, this book reveals: \u2014The Hidden 1%: They might be a local beer distributor, a dentist with a regional network of practices, a commercial HVAC contractor with trucks around town, or a restaurateur who keeps opening new locations. For every public company CEO, more than a thousand private business owners each have transformational wealth. \u2014 The Blueprint for Wealth: Zidar and Zwick describe where Main Street Millionaires come from, how they grew rich, and how much money they make. Their stories suggest the American Dream is not dead and many paths to prosperity remain open today. \u2014 Power Brokers: Armed with their fortunes, Main Street Millionaires wield power in city halls, statehouses, and Washington, often bending policy to protect what they\u2019ve built. They are both growing the economic pie and grabbing bigger slices for themselves. The Everywhere Millionaire celebrates the stories of entrepreneurs who seized opportunities while asking hard questions about how concentrated wealth and power shape society. It is an essential guide to seeing the economy as it really is and recognizing the surprising paths to prosperity\u2014and influence\u2014everywhere.",
+        "industryIdentifiers": [
+          {
+            "type": "ISBN_13",
+            "identifier": "9781250378514"
+          },
+          {
+            "type": "ISBN_10",
+            "identifier": "1250378516"
+          }
+        ],
+        "readingModes": {
+          "text": true,
+          "image": false
+        },
+        "pageCount": 216,
+        "printType": "BOOK",
+        "categories": [
+          "Business & Economics"
+        ],
+        "maturityRating": "NOT_MATURE",
+        "allowAnonLogging": true,
+        "contentVersion": "1.4.3.0.preview.2",
+        "panelizationSummary": {
+          "containsEpubBubbles": false,
+          "containsImageBubbles": false
+        },
+        "imageLinks": {
+          "smallThumbnail": "http://books.google.com/books/content?id=eJOhEQAAQBAJ&printsec=frontcover&img=1&zoom=5&edge=curl&source=gbs_api",
+          "thumbnail": "http://books.google.com/books/content?id=eJOhEQAAQBAJ&printsec=frontcover&img=1&zoom=1&edge=curl&source=gbs_api"
+        },
+        "language": "en",
+        "previewLink": "http://books.google.com/books?id=eJOhEQAAQBAJ&printsec=frontcover&dq=intitle:%22The+Everywhere+Millionaire%22+inauthor:%22Owen+Zidar+and+Eric+Zwick%22&hl=&cd=1&source=gbs_api",
+        "infoLink": "https://play.google.com/store/books/details?id=eJOhEQAAQBAJ&source=gbs_api",
+        "canonicalVolumeLink": "https://play.google.com/store/books/details?id=eJOhEQAAQBAJ"
+      },
+      "saleInfo": {
+        "country": "US",
+        "saleability": "FOR_SALE",
+        "isEbook": true,
+        "listPrice": {
+          "amount": 16.99,
+          "currencyCode": "USD"
+        },
+        "retailPrice": {
+          "amount": 16.99,
+          "currencyCode": "USD"
+        },
+        "buyLink": "https://play.google.com/store/books/details?id=eJOhEQAAQBAJ&rdid=book-eJOhEQAAQBAJ&rdot=1&source=gbs_api",
+        "offers": [
+          {
+            "finskyOfferType": 1,
+            "listPrice": {
+              "amountInMicros": 16990000,
+              "currencyCode": "USD"
+            },
+            "retailPrice": {
+              "amountInMicros": 16990000,
+              "currencyCode": "USD"
+            },
+            "giftable": true
+          }
+        ]
+      },
+      "accessInfo": {
+        "country": "US",
+        "viewability": "PARTIAL",
+        "embeddable": true,
+        "publicDomain": false,
+        "textToSpeechPermission": "ALLOWED",
+        "epub": {
+          "isAvailable": true,
+          "acsTokenLink": "http://books.google.com/books/download/The_Everywhere_Millionaire-sample-epub.acsm?id=eJOhEQAAQBAJ&format=epub&output=acs4_fulfillment_token&dl_type=sample&source=gbs_api"
+        },
+        "pdf": {
+          "isAvailable": false
+        },
+        "webReaderLink": "http://play.google.com/books/reader?id=eJOhEQAAQBAJ&hl=&source=gbs_api",
+        "accessViewStatus": "SAMPLE",
+        "quoteSharingAllowed": false
+      },
+      "searchInfo": {
+        "textSnippet": "Most people think the path to great wealth runs through Wall Street or Silicon Valley. We\u2019re told you must be a Zuckerberg, a Musk, or a Jamie Dimon to get rich. But this story is wrong."
+      }
+    },
+    {
+      "kind": "books#volume",
+      "id": "-nwmEgAAQBAJ",
+      "etag": "xFmXYET+Ito",
+      "selfLink": "https://www.googleapis.com/books/v1/volumes/-nwmEgAAQBAJ",
+      "volumeInfo": {
+        "title": "The Everywhere Millionaire",
+        "subtitle": "Who Is Really Rich in America and How They Got There",
+        "authors": [
+          "Owen Zidar"
+        ],
+        "publisher": "OWEN",
+        "description": "From two leading economists comes a groundbreaking new portrait of the hidden fortunes of Main Street business owners\u2014ordinary Americans who built extraordinary wealth and are quietly rewriting the rules of money and power. Most people think the path to great wealth runs through Wall Street or Silicon Valley. We\u2019re told you must be a Zuckerberg, a Musk, or a Jamie Dimon to get rich. But this story is wrong. Drawing on unprecedented data from a decade of research and vivid real-life stories of entrepreneurs\u2014from a self-made hot-dog stand billionaire to the heirs of an auto dealer\u2014Zidar and Zwick reveal a surprising truth: prosperity is more attainable, more widely distributed, and closer to home than we imagine. A multitude of Americans have built staggering fortunes by running often unglamorous businesses far from the spotlight. A quiet revolution in the business world\u2014the rise of \u201cpass-through\u201d firms like S-corporations and partnerships\u2014supercharged this wealth, channeling vast income directly to business owners rather than traditional corporations. Part economic detective story, part roadmap to riches, this book reveals: \u2014The Hidden 1%: They might be a local beer distributor, a dentist with a regional network of practices, a commercial HVAC contractor with trucks around town, or a restaurateur who keeps opening new locations. For every public company CEO, more than a thousand private business owners each have transformational wealth. \u2014 The Blueprint for Wealth: Zidar and Zwick describe where Main Street Millionaires come from, how they grew rich, and how much money they make. Their stories suggest the American Dream is not dead and many paths to prosperity remain open today. \u2014 Power Brokers: Armed with their fortunes, Main Street Millionaires wield power in city halls, statehouses, and Washington, often bending policy to protect what they\u2019ve built. They are both growing the economic pie and grabbing bigger slices for themselves. The Everywhere Millionaire celebrates the stories of entrepreneurs who seized opportunities while asking hard questions about how concentrated wealth and power shape society. It is an essential guide to seeing the economy as it really is and recognizing the surprising paths to prosperity\u2014and influence\u2014everywhere.",
+        "readingModes": {
+          "text": true,
+          "image": true
+        },
+        "pageCount": 174,
+        "printType": "BOOK",
+        "categories": [
+          "Business & Economics"
+        ],
+        "maturityRating": "NOT_MATURE",
+        "allowAnonLogging": true,
+        "contentVersion": "preview-1.0.0",
+        "panelizationSummary": {
+          "containsEpubBubbles": false,
+          "containsImageBubbles": false
+        },
+        "imageLinks": {
+          "smallThumbnail": "http://books.google.com/books/content?id=-nwmEgAAQBAJ&printsec=frontcover&img=1&zoom=5&edge=curl&source=gbs_api",
+          "thumbnail": "http://books.google.com/books/content?id=-nwmEgAAQBAJ&printsec=frontcover&img=1&zoom=1&edge=curl&source=gbs_api"
+        },
+        "language": "en",
+        "previewLink": "http://books.google.com/books?id=-nwmEgAAQBAJ&printsec=frontcover&dq=intitle:%22The+Everywhere+Millionaire%22+inauthor:%22Owen+Zidar+and+Eric+Zwick%22&hl=&cd=2&source=gbs_api",
+        "infoLink": "https://play.google.com/store/books/details?id=-nwmEgAAQBAJ&source=gbs_api",
+        "canonicalVolumeLink": "https://play.google.com/store/books/details?id=-nwmEgAAQBAJ"
+      },
+      "saleInfo": {
+        "country": "US",
+        "saleability": "FOR_SALE",
+        "isEbook": true,
+        "listPrice": {
+          "amount": 3.49,
+          "currencyCode": "USD"
+        },
+        "retailPrice": {
+          "amount": 3.49,
+          "currencyCode": "USD"
+        },
+        "buyLink": "https://play.google.com/store/books/details?id=-nwmEgAAQBAJ&rdid=book--nwmEgAAQBAJ&rdot=1&source=gbs_api",
+        "offers": [
+          {
+            "finskyOfferType": 1,
+            "listPrice": {
+              "amountInMicros": 3490000,
+              "currencyCode": "USD"
+            },
+            "retailPrice": {
+              "amountInMicros": 3490000,
+              "currencyCode": "USD"
+            },
+            "giftable": true
+          }
+        ]
+      },
+      "accessInfo": {
+        "country": "US",
+        "viewability": "PARTIAL",
+        "embeddable": true,
+        "publicDomain": false,
+        "textToSpeechPermission": "ALLOWED",
+        "epub": {
+          "isAvailable": true,
+          "acsTokenLink": "http://books.google.com/books/download/The_Everywhere_Millionaire-sample-epub.acsm?id=-nwmEgAAQBAJ&format=epub&output=acs4_fulfillment_token&dl_type=sample&source=gbs_api"
+        },
+        "pdf": {
+          "isAvailable": true,
+          "acsTokenLink": "http://books.google.com/books/download/The_Everywhere_Millionaire-sample-pdf.acsm?id=-nwmEgAAQBAJ&format=pdf&output=acs4_fulfillment_token&dl_type=sample&source=gbs_api"
+        },
+        "webReaderLink": "http://play.google.com/books/reader?id=-nwmEgAAQBAJ&hl=&source=gbs_api",
+        "accessViewStatus": "SAMPLE",
+        "quoteSharingAllowed": false
+      },
+      "searchInfo": {
+        "textSnippet": "Most people think the path to great wealth runs through Wall Street or Silicon Valley. We\u2019re told you must be a Zuckerberg, a Musk, or a Jamie Dimon to get rich. But this story is wrong."
+      }
+    },
+    {
+      "kind": "books#volume",
+      "id": "zdEVEgAAQBAJ",
+      "etag": "vdPUAibtxTw",
+      "selfLink": "https://www.googleapis.com/books/v1/volumes/zdEVEgAAQBAJ",
+      "volumeInfo": {
+        "title": "Owen Zidar y Eric Zwick, El Millonario de Todas Partes",
+        "subtitle": "RESUMEN Y WORKBOOK Qui\u00e9n es realmente rico en Estados Unidos y c\u00f3mo lleg\u00f3 all\u00ed",
+        "authors": [
+          "Biblioteca en espa\u00f1ol"
+        ],
+        "publisher": "Oprekin",
+        "description": "Casi todos imaginamos al rico estadounidense como un fundador de tecnolog\u00eda o un banquero de Wall Street. Los datos cuentan otra historia. En The Everywhere Millionaire (El millonario de todas partes), los economistas Owen Zidar y Eric Zwick encontraron a unos tres millones de due\u00f1os de negocios privados, entre ellos concesionarios de autos, dentistas, distribuidores y fundadores de cadenas de restaurantes, que juntos poseen m\u00e1s de trece veces la riqueza de la lista Forbes 400. La mayor\u00eda no hered\u00f3 su empresa. Pero muchos tambi\u00e9n se benefician de reglas fiscales y protecciones legales que casi nadie conoce. \u00bfEs el sue\u00f1o americano en acci\u00f3n o desigualdad econ\u00f3mica a la vista de todos? Este resumen extendido y workbook le ayuda a responder por su cuenta. Recorre, cap\u00edtulo por cap\u00edtulo, la investigaci\u00f3n del libro sobre desigualdad de ingresos, empresas pass-through e impuestos, due\u00f1os de peque\u00f1os negocios y el poder pol\u00edtico de los millonarios de Main Street. Incluye 12 cap\u00edtulos, introducci\u00f3n, conclusi\u00f3n, l\u00ednea de tiempo, glosario, una gu\u00eda de club de lectura en seis sesiones y preguntas de reflexi\u00f3n pensadas para ebook, audiolibro e impresi\u00f3n. Aviso: esta es una gu\u00eda de estudio independiente. No est\u00e1 afiliada a Owen Zidar, Eric Zwick ni a su editorial, no sustituye al libro original y no ofrece asesor\u00eda financiera, fiscal ni legal. L\u00e9alo junto al original o ll\u00e9velo a su pr\u00f3ximo club de lectura. Compre ahora y descubra qui\u00e9n es realmente rico en Estados Unidos.",
+        "readingModes": {
+          "text": true,
+          "image": true
+        },
+        "pageCount": 104,
+        "printType": "BOOK",
+        "categories": [
+          "Business & Economics"
+        ],
+        "maturityRating": "NOT_MATURE",
+        "allowAnonLogging": false,
+        "contentVersion": "preview-1.0.0",
+        "panelizationSummary": {
+          "containsEpubBubbles": false,
+          "containsImageBubbles": false
+        },
+        "imageLinks": {
+          "smallThumbnail": "http://books.google.com/books/content?id=zdEVEgAAQBAJ&printsec=frontcover&img=1&zoom=5&edge=curl&source=gbs_api",
+          "thumbnail": "http://books.google.com/books/content?id=zdEVEgAAQBAJ&printsec=frontcover&img=1&zoom=1&edge=curl&source=gbs_api"
+        },
+        "language": "es",
+        "previewLink": "http://books.google.com/books?id=zdEVEgAAQBAJ&printsec=frontcover&dq=intitle:%22The+Everywhere+Millionaire%22+inauthor:%22Owen+Zidar+and+Eric+Zwick%22&hl=&cd=3&source=gbs_api",
+        "infoLink": "https://play.google.com/store/books/details?id=zdEVEgAAQBAJ&source=gbs_api",
+        "canonicalVolumeLink": "https://play.google.com/store/books/details?id=zdEVEgAAQBAJ"
+      },
+      "saleInfo": {
+        "country": "US",
+        "saleability": "FOR_SALE",
+        "isEbook": true,
+        "listPrice": {
+          "amount": 6.99,
+          "currencyCode": "USD"
+        },
+        "retailPrice": {
+          "amount": 6.99,
+          "currencyCode": "USD"
+        },
+        "buyLink": "https://play.google.com/store/books/details?id=zdEVEgAAQBAJ&rdid=book-zdEVEgAAQBAJ&rdot=1&source=gbs_api",
+        "offers": [
+          {
+            "finskyOfferType": 1,
+            "listPrice": {
+              "amountInMicros": 6990000,
+              "currencyCode": "USD"
+            },
+            "retailPrice": {
+              "amountInMicros": 6990000,
+              "currencyCode": "USD"
+            },
+            "giftable": true
+          }
+        ]
+      },
+      "accessInfo": {
+        "country": "US",
+        "viewability": "PARTIAL",
+        "embeddable": true,
+        "publicDomain": false,
+        "textToSpeechPermission": "ALLOWED",
+        "epub": {
+          "isAvailable": true
+        },
+        "pdf": {
+          "isAvailable": true
+        },
+        "webReaderLink": "http://play.google.com/books/reader?id=zdEVEgAAQBAJ&hl=&source=gbs_api",
+        "accessViewStatus": "SAMPLE",
+        "quoteSharingAllowed": false
+      },
+      "searchInfo": {
+        "textSnippet": "L\u00e9alo junto al original o ll\u00e9velo a su pr\u00f3ximo club de lectura. Compre ahora y descubra qui\u00e9n es realmente rico en Estados Unidos."
+      }
+    }
+  ]
+}
