@@ -3154,5 +3154,17 @@
     "pacing": "methodical, research-driven",
     "themes": "wealth distribution, entrepreneurship, American Dream",
     "setting": "contemporary America, focusing on small businesses"
+  },
+  {
+    "slug": "a_spy_among_friends_ben_macintyre",
+    "title": "A Spy Among Friends",
+    "author": "Ben MacIntyre",
+    "familiarity": "high",
+    "clean_description": "A Spy Among Friends details the life of Kim Philby, a British intelligence officer who was a double agent for the Soviet Union during the Cold War. The book explores his relationships with fellow spies Nicholas Elliott and James Jesus Angleton, who were unaware of his betrayal. Through a blend of personal papers and intelligence files, the narrative reveals how Philby managed to deceive his colleagues and the consequences of his actions.",
+    "genre": "Biography & Memoir",
+    "tone_and_style": "engaging, suspenseful, analytical",
+    "pacing": "fast-paced, investigative",
+    "themes": "betrayal, loyalty, espionage",
+    "setting": "Cold War era, British intelligence"
   }
 ]

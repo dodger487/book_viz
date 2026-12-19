@@ -1,0 +1,249 @@
+{
+  "kind": "books#volumes",
+  "totalItems": 4,
+  "items": [
+    {
+      "kind": "books#volume",
+      "id": "wIzIAgAAQBAJ",
+      "etag": "88A1uDtSdkU",
+      "selfLink": "https://www.googleapis.com/books/v1/volumes/wIzIAgAAQBAJ",
+      "volumeInfo": {
+        "title": "A Spy Among Friends",
+        "subtitle": "Kim Philby and the Great Betrayal",
+        "authors": [
+          "Ben Macintyre"
+        ],
+        "publisher": "Crown",
+        "publishedDate": "2014-07-29",
+        "description": "NEW YORK TIMES BESTSELLER \u2022 The epic true story of Kim Philby, the Cold War\u2019s most infamous spy, from the \u201cmaster storyteller\u201d (San Francisco Chronicle) and author of Prisoners of the Castle. Now an MGM+ series starring Damian Lewis, Guy Pearce, and Anna Maxwell Martin \u201c[A Spy Among Friends] reads like a story by Graham Greene, Ian Fleming, or John le Carr\u00e9, leavened with a dollop of P. G. Wodehouse.\u201d\u2014Walter Isaacson, New York Times Book Review Who was Kim Philby? Those closest to him\u2014like his fellow MI6 officer and best friend since childhood, Nicholas Elliot, and the CIA\u2019s head of counterintelligence, James Jesus Angleton\u2014knew him as a loyal confidant and an unshakeable patriot. Philby was a brilliant and charming man who rose to head Britain\u2019s counterintelligence against the Soviet Union. Together with Elliott and Angleton he stood on the front lines of the Cold War, holding Communism at bay. But he was secretly betraying them both: He was working for the Russians the entire time. Every word uttered in confidence to Philby made its way to Moscow, sinking almost every important Anglo-American spy operation for twenty years and costing hundreds of lives. So how was this cunning double-agent finally exposed? In A Spy Among Friends, Ben Macintyre expertly weaves the heart-pounding tale of how Philby almost got away with it all\u2014and what happened when he was finally unmasked. Based on personal papers and never-before-seen British intelligence files and told with heart-pounding suspense and keen psychological insight, A Spy Among Friends is a fascinating portrait of a Cold War spy and the countrymen who remained willfully blind to his treachery. ONE OF THE BEST BOOKS OF THE YEAR: The New York Times Book Review, The Washington Post, Entertainment Weekly, Shelf Awareness",
+        "industryIdentifiers": [
+          {
+            "type": "ISBN_13",
+            "identifier": "9780804136648"
+          },
+          {
+            "type": "ISBN_10",
+            "identifier": "0804136645"
+          }
+        ],
+        "readingModes": {
+          "text": true,
+          "image": false
+        },
+        "pageCount": 474,
+        "printType": "BOOK",
+        "categories": [
+          "History"
+        ],
+        "averageRating": 4,
+        "ratingsCount": 1,
+        "maturityRating": "NOT_MATURE",
+        "allowAnonLogging": true,
+        "contentVersion": "1.22.23.0.preview.2",
+        "panelizationSummary": {
+          "containsEpubBubbles": false,
+          "containsImageBubbles": false
+        },
+        "imageLinks": {
+          "smallThumbnail": "http://books.google.com/books/content?id=wIzIAgAAQBAJ&printsec=frontcover&img=1&zoom=5&edge=curl&source=gbs_api",
+          "thumbnail": "http://books.google.com/books/content?id=wIzIAgAAQBAJ&printsec=frontcover&img=1&zoom=1&edge=curl&source=gbs_api"
+        },
+        "language": "en",
+        "previewLink": "http://books.google.com/books?id=wIzIAgAAQBAJ&printsec=frontcover&dq=intitle:%22A+Spy+Among+Friends%22+inauthor:%22Ben+MacIntyre%22&hl=&cd=1&source=gbs_api",
+        "infoLink": "https://play.google.com/store/books/details?id=wIzIAgAAQBAJ&source=gbs_api",
+        "canonicalVolumeLink": "https://play.google.com/store/books/details?id=wIzIAgAAQBAJ"
+      },
+      "saleInfo": {
+        "country": "US",
+        "saleability": "FOR_SALE",
+        "isEbook": true,
+        "listPrice": {
+          "amount": 4.99,
+          "currencyCode": "USD"
+        },
+        "retailPrice": {
+          "amount": 4.99,
+          "currencyCode": "USD"
+        },
+        "buyLink": "https://play.google.com/store/books/details?id=wIzIAgAAQBAJ&rdid=book-wIzIAgAAQBAJ&rdot=1&source=gbs_api",
+        "offers": [
+          {
+            "finskyOfferType": 1,
+            "listPrice": {
+              "amountInMicros": 4990000,
+              "currencyCode": "USD"
+            },
+            "retailPrice": {
+              "amountInMicros": 4990000,
+              "currencyCode": "USD"
+            },
+            "giftable": true
+          }
+        ]
+      },
+      "accessInfo": {
+        "country": "US",
+        "viewability": "PARTIAL",
+        "embeddable": true,
+        "publicDomain": false,
+        "textToSpeechPermission": "ALLOWED",
+        "epub": {
+          "isAvailable": true,
+          "acsTokenLink": "http://books.google.com/books/download/A_Spy_Among_Friends-sample-epub.acsm?id=wIzIAgAAQBAJ&format=epub&output=acs4_fulfillment_token&dl_type=sample&source=gbs_api"
+        },
+        "pdf": {
+          "isAvailable": false
+        },
+        "webReaderLink": "http://play.google.com/books/reader?id=wIzIAgAAQBAJ&hl=&source=gbs_api",
+        "accessViewStatus": "SAMPLE",
+        "quoteSharingAllowed": false
+      },
+      "searchInfo": {
+        "textSnippet": "So how was this cunning double-agent finally exposed? In A Spy Among Friends, Ben Macintyre expertly weaves the heart-pounding tale of how Philby almost got away with it all\u2014and what happened when he was finally unmasked."
+      }
+    },
+    {
+      "kind": "books#volume",
+      "id": "Jw7UAgAAQBAJ",
+      "etag": "Fd79XIM7CPs",
+      "selfLink": "https://www.googleapis.com/books/v1/volumes/Jw7UAgAAQBAJ",
+      "volumeInfo": {
+        "title": "A Spy Among Friends",
+        "subtitle": "Now a major ITV series starring Damian Lewis and Guy Pearce",
+        "authors": [
+          "Ben Macintyre"
+        ],
+        "publisher": "Bloomsbury Publishing",
+        "publishedDate": "2014-03-03",
+        "description": "Kim Philby was the most notorious British defector and Soviet mole in history. Agent, double agent, traitor and enigma, he betrayed every secret of Allied operations to the Russians in the early years of the Cold War. Philby's two closest friends in the intelligence world, Nicholas Elliott of MI6 and James Jesus Angleton, the CIA intelligence chief, thought they knew Philby better than anyone, and then discovered they had not known him at all. This is a story of intimate duplicity; of loyalty, trust and treachery, class and conscience; of an ideological battle waged by men with cut-glass accents and well-made suits in the comfortable clubs and restaurants of London and Washington; of male friendships forged, and then systematically betrayed. With access to newly released MI5 files and previously unseen family papers, and with the cooperation of former officers of MI6 and the CIA, this definitive biography unlocks what is perhaps the last great secret of the Cold War.",
+        "industryIdentifiers": [
+          {
+            "type": "ISBN_13",
+            "identifier": "9781408851746"
+          },
+          {
+            "type": "ISBN_10",
+            "identifier": "1408851741"
+          }
+        ],
+        "readingModes": {
+          "text": true,
+          "image": false
+        },
+        "pageCount": 292,
+        "printType": "BOOK",
+        "categories": [
+          "History"
+        ],
+        "maturityRating": "NOT_MATURE",
+        "allowAnonLogging": true,
+        "contentVersion": "1.19.18.0.preview.2",
+        "panelizationSummary": {
+          "containsEpubBubbles": false,
+          "containsImageBubbles": false
+        },
+        "imageLinks": {
+          "smallThumbnail": "http://books.google.com/books/content?id=Jw7UAgAAQBAJ&printsec=frontcover&img=1&zoom=5&source=gbs_api",
+          "thumbnail": "http://books.google.com/books/content?id=Jw7UAgAAQBAJ&printsec=frontcover&img=1&zoom=1&source=gbs_api"
+        },
+        "language": "en",
+        "previewLink": "http://books.google.com/books?id=Jw7UAgAAQBAJ&dq=intitle:%22A+Spy+Among+Friends%22+inauthor:%22Ben+MacIntyre%22&hl=&cd=2&source=gbs_api",
+        "infoLink": "http://books.google.com/books?id=Jw7UAgAAQBAJ&dq=intitle:%22A+Spy+Among+Friends%22+inauthor:%22Ben+MacIntyre%22&hl=&source=gbs_api",
+        "canonicalVolumeLink": "https://books.google.com/books/about/A_Spy_Among_Friends.html?hl=&id=Jw7UAgAAQBAJ"
+      },
+      "saleInfo": {
+        "country": "US",
+        "saleability": "NOT_FOR_SALE",
+        "isEbook": false
+      },
+      "accessInfo": {
+        "country": "US",
+        "viewability": "NO_PAGES",
+        "embeddable": false,
+        "publicDomain": false,
+        "textToSpeechPermission": "ALLOWED",
+        "epub": {
+          "isAvailable": true
+        },
+        "pdf": {
+          "isAvailable": true
+        },
+        "webReaderLink": "http://play.google.com/books/reader?id=Jw7UAgAAQBAJ&hl=&source=gbs_api",
+        "accessViewStatus": "NONE",
+        "quoteSharingAllowed": false
+      },
+      "searchInfo": {
+        "textSnippet": "This is a story of loyalty, trust and treachery, class and conscience, of male friendships forged, and then systematically betrayed."
+      }
+    },
+    {
+      "kind": "books#volume",
+      "id": "2vjl0QEACAAJ",
+      "etag": "h4kik73LBbI",
+      "selfLink": "https://www.googleapis.com/books/v1/volumes/2vjl0QEACAAJ",
+      "volumeInfo": {
+        "title": "A Spy Among Friends",
+        "subtitle": "A True Story of Cold War Espionage and Betrayal",
+        "authors": [
+          "Ben Macintyre"
+        ],
+        "publishedDate": "2014",
+        "industryIdentifiers": [
+          {
+            "type": "ISBN_10",
+            "identifier": "1408851725"
+          },
+          {
+            "type": "ISBN_13",
+            "identifier": "9781408851722"
+          }
+        ],
+        "readingModes": {
+          "text": false,
+          "image": false
+        },
+        "pageCount": 0,
+        "printType": "BOOK",
+        "categories": [
+          "Spies"
+        ],
+        "maturityRating": "NOT_MATURE",
+        "allowAnonLogging": false,
+        "contentVersion": "preview-1.0.0",
+        "panelizationSummary": {
+          "containsEpubBubbles": false,
+          "containsImageBubbles": false
+        },
+        "imageLinks": {
+          "smallThumbnail": "http://books.google.com/books/content?id=2vjl0QEACAAJ&printsec=frontcover&img=1&zoom=5&source=gbs_api",
+          "thumbnail": "http://books.google.com/books/content?id=2vjl0QEACAAJ&printsec=frontcover&img=1&zoom=1&source=gbs_api"
+        },
+        "language": "en",
+        "previewLink": "http://books.google.com/books?id=2vjl0QEACAAJ&dq=intitle:%22A+Spy+Among+Friends%22+inauthor:%22Ben+MacIntyre%22&hl=&cd=3&source=gbs_api",
+        "infoLink": "http://books.google.com/books?id=2vjl0QEACAAJ&dq=intitle:%22A+Spy+Among+Friends%22+inauthor:%22Ben+MacIntyre%22&hl=&source=gbs_api",
+        "canonicalVolumeLink": "https://books.google.com/books/about/A_Spy_Among_Friends.html?hl=&id=2vjl0QEACAAJ"
+      },
+      "saleInfo": {
+        "country": "US",
+        "saleability": "NOT_FOR_SALE",
+        "isEbook": false
+      },
+      "accessInfo": {
+        "country": "US",
+        "viewability": "NO_PAGES",
+        "embeddable": false,
+        "publicDomain": false,
+        "textToSpeechPermission": "ALLOWED",
+        "epub": {
+          "isAvailable": false
+        },
+        "pdf": {
+          "isAvailable": false
+        },
+        "webReaderLink": "http://play.google.com/books/reader?id=2vjl0QEACAAJ&hl=&source=gbs_api",
+        "accessViewStatus": "NONE",
+        "quoteSharingAllowed": false
+      }
+    }
+  ]
+}

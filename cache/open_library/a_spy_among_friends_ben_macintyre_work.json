@@ -1,0 +1,103 @@
+{
+  "title": "A Spy Among Friends Kim Philby And The Great Betrayal",
+  "covers": [
+    7472236,
+    8453466,
+    8478264,
+    12138987,
+    9436524,
+    10865204,
+    -1
+  ],
+  "key": "/works/OL17384663W",
+  "authors": [
+    {
+      "type": {
+        "key": "/type/author_role"
+      },
+      "author": {
+        "key": "/authors/OL381435A"
+      }
+    },
+    {
+      "type": {
+        "key": "/type/author_role"
+      },
+      "author": {
+        "key": "/authors/OL426697A"
+      }
+    },
+    {
+      "type": {
+        "key": "/type/author_role"
+      },
+      "author": {
+        "key": "/authors/OL2101074A"
+      }
+    }
+  ],
+  "type": {
+    "key": "/type/work"
+  },
+  "subjects": [
+    "Philby, kim, 1912-1988",
+    "Spies",
+    "Espionage, russian",
+    "Secret service, great britain",
+    "Friends and associates",
+    "Biography",
+    "Soviet Espionage",
+    "History",
+    "Friendship",
+    "Spionage",
+    "Historia",
+    "Spioner",
+    "nyt:combined-print-and-e-book-nonfiction=2014-08-17",
+    "New York Times bestseller",
+    "New York Times reviewed",
+    "nyt:espionage=2015-06-07",
+    "Large type books",
+    "Espions",
+    "Biographies",
+    "Amis et relations",
+    "Secret service",
+    "Betrayal",
+    "Espionnage sovi\u00e9tique",
+    "Service secret",
+    "Trahison (Morale)"
+  ],
+  "subject_places": [
+    "Great Britain"
+  ],
+  "subject_people": [
+    "Kim Philby (1912-1988)"
+  ],
+  "links": [
+    {
+      "url": "http://www.nytimes.com/2014/07/27/books/review/ben-macintyres-a-spy-among-friends.html",
+      "title": "New York Times review",
+      "type": {
+        "key": "/type/link"
+      }
+    }
+  ],
+  "description": {
+    "type": "/type/text",
+    "value": "Kim Philby was the greatest spy in history, a brilliant and charming man who rose to head Britain's counterintelligence against the Soviet Union during the height of the Cold War, while he was secretly working for the enemy. Nobody thought he knew Philby like Nicholas Elliott, Philby's best friend and fellow officer in MI6. But Philby was secretly betraying his friend. Every word Elliott breathed to Philby was transmitted back to Moscow, along with those of James Jesus Angleton, head of the CIA."
+  },
+  "literary_forms": [
+    {
+      "key": "/tags/OL184T"
+    }
+  ],
+  "latest_revision": 10,
+  "revision": 10,
+  "created": {
+    "type": "/type/datetime",
+    "value": "2016-10-14T02:09:53.424209"
+  },
+  "last_modified": {
+    "type": "/type/datetime",
+    "value": "2026-11-22T09:30:59.400739"
+  }
+}

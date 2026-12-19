@@ -1,0 +1,49 @@
+{
+  "type": "standard",
+  "title": "Ben Macintyre",
+  "displaytitle": "<span lang=\"en\" dir=\"ltr\"><span class=\"mw-page-title-main\">Ben Macintyre</span></span>",
+  "namespace": {
+    "id": 0,
+    "text": ""
+  },
+  "wikibase_item": "Q2895507",
+  "titles": {
+    "canonical": "Ben_Macintyre",
+    "normalized": "Ben Macintyre",
+    "display": "<span lang=\"en\" dir=\"ltr\"><span class=\"mw-page-title-main\">Ben Macintyre</span></span>"
+  },
+  "pageid": 6058649,
+  "thumbnail": {
+    "source": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c4/Ben_Macintyre.jpg/330px-Ben_Macintyre.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+    "width": 330,
+    "height": 586
+  },
+  "originalimage": {
+    "source": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c4/Ben_Macintyre.jpg/1920px-Ben_Macintyre.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+    "width": 3376,
+    "height": 6000
+  },
+  "lang": "en",
+  "dir": "ltr",
+  "revision": "1390950435",
+  "tid": "93d4a17a-f580-11f1-8e96-788872281d98",
+  "timestamp": "2026-12-11T16:33:21Z",
+  "description": "British columnist and author (born 1963)",
+  "description_source": "local",
+  "content_urls": {
+    "desktop": {
+      "page": "https://en.wikipedia.org/wiki/Ben_Macintyre",
+      "revisions": "https://en.wikipedia.org/wiki/Ben_Macintyre?action=history",
+      "edit": "https://en.wikipedia.org/wiki/Ben_Macintyre?action=edit",
+      "talk": "https://en.wikipedia.org/wiki/Talk:Ben_Macintyre"
+    },
+    "mobile": {
+      "page": "https://en.wikipedia.org/wiki/Ben_Macintyre",
+      "revisions": "https://en.wikipedia.org/wiki/Special:History/Ben_Macintyre",
+      "edit": "https://en.wikipedia.org/wiki/Ben_Macintyre?action=edit",
+      "talk": "https://en.wikipedia.org/wiki/Talk:Ben_Macintyre"
+    }
+  },
+  "extract": "Benedict Richard Pierce Macintyre is a British writer. He has written many books, and received numerous awards for both fiction and non-fiction works.",
+  "extract_html": "<p><b>Benedict Richard Pierce Macintyre</b> is a British writer. He has written many books, and received numerous awards for both fiction and non-fiction works.</p>"
+}
