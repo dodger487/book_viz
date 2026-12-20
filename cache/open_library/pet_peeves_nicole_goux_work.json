@@ -1,0 +1,27 @@
+{
+  "type": {
+    "key": "/type/work"
+  },
+  "title": "Pet Peeves",
+  "authors": [
+    {
+      "type": {
+        "key": "/type/author_role"
+      },
+      "author": {
+        "key": "/authors/OL7646456A"
+      }
+    }
+  ],
+  "key": "/works/OL29196595W",
+  "latest_revision": 1,
+  "revision": 1,
+  "created": {
+    "type": "/type/datetime",
+    "value": "2022-10-19T23:08:11.930130"
+  },
+  "last_modified": {
+    "type": "/type/datetime",
+    "value": "2022-10-19T23:08:11.930130"
+  }
+}

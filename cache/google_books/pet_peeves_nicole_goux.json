@@ -1,0 +1,104 @@
+{
+  "kind": "books#volumes",
+  "totalItems": 1,
+  "items": [
+    {
+      "kind": "books#volume",
+      "id": "Mm8-EQAAQBAJ",
+      "etag": "AcbuynAVRR4",
+      "selfLink": "https://www.googleapis.com/books/v1/volumes/Mm8-EQAAQBAJ",
+      "volumeInfo": {
+        "title": "Pet Peeves",
+        "authors": [
+          "Nicole Goux"
+        ],
+        "publisher": "SCB Distributors",
+        "publishedDate": "2023-05-23",
+        "description": "Bobbie\u2019s life is going nowhere fast. She\u2019s working at a bar, wanting to play music but never having the time or energy. The only bright spot is her dog \u2013 always cheerful, always cuddly, and always there for her. As As the relentless day-in, day-out of work piles up, music and roommates and social plans begin to seem less and less important as Bobbie struggles to make rent and have any time to be creative. The only thing she has time for outside her job is her dog . . . and her dog is going to do everything he can to keep it that way. This This debut solo graphic novel from breakout author Nicole Goux explores the struggles of a young artist \u2013 haunted not only by debt and society, but by more sinister (though adorable) canine forces.",
+        "industryIdentifiers": [
+          {
+            "type": "ISBN_13",
+            "identifier": "9781917355100"
+          },
+          {
+            "type": "ISBN_10",
+            "identifier": "1917355106"
+          }
+        ],
+        "readingModes": {
+          "text": true,
+          "image": true
+        },
+        "pageCount": 102,
+        "printType": "BOOK",
+        "categories": [
+          "Fiction"
+        ],
+        "maturityRating": "NOT_MATURE",
+        "allowAnonLogging": false,
+        "contentVersion": "1.1.1.0.preview.3",
+        "panelizationSummary": {
+          "containsEpubBubbles": false,
+          "containsImageBubbles": false
+        },
+        "imageLinks": {
+          "smallThumbnail": "http://books.google.com/books/content?id=Mm8-EQAAQBAJ&printsec=frontcover&img=1&zoom=5&edge=curl&source=gbs_api",
+          "thumbnail": "http://books.google.com/books/content?id=Mm8-EQAAQBAJ&printsec=frontcover&img=1&zoom=1&edge=curl&source=gbs_api"
+        },
+        "language": "en",
+        "previewLink": "http://books.google.com/books?id=Mm8-EQAAQBAJ&printsec=frontcover&dq=intitle:%22Pet+Peeves%22+inauthor:%22Nicole+Goux%22&hl=&cd=1&source=gbs_api",
+        "infoLink": "https://play.google.com/store/books/details?id=Mm8-EQAAQBAJ&source=gbs_api",
+        "canonicalVolumeLink": "https://play.google.com/store/books/details?id=Mm8-EQAAQBAJ"
+      },
+      "saleInfo": {
+        "country": "US",
+        "saleability": "FOR_SALE",
+        "isEbook": true,
+        "listPrice": {
+          "amount": 16.95,
+          "currencyCode": "USD"
+        },
+        "retailPrice": {
+          "amount": 16.95,
+          "currencyCode": "USD"
+        },
+        "buyLink": "https://play.google.com/store/books/details?id=Mm8-EQAAQBAJ&rdid=book-Mm8-EQAAQBAJ&rdot=1&source=gbs_api",
+        "offers": [
+          {
+            "finskyOfferType": 1,
+            "listPrice": {
+              "amountInMicros": 16950000,
+              "currencyCode": "USD"
+            },
+            "retailPrice": {
+              "amountInMicros": 16950000,
+              "currencyCode": "USD"
+            },
+            "giftable": true
+          }
+        ]
+      },
+      "accessInfo": {
+        "country": "US",
+        "viewability": "PARTIAL",
+        "embeddable": true,
+        "publicDomain": false,
+        "textToSpeechPermission": "ALLOWED",
+        "epub": {
+          "isAvailable": true,
+          "acsTokenLink": "http://books.google.com/books/download/Pet_Peeves-sample-epub.acsm?id=Mm8-EQAAQBAJ&format=epub&output=acs4_fulfillment_token&dl_type=sample&source=gbs_api"
+        },
+        "pdf": {
+          "isAvailable": true,
+          "acsTokenLink": "http://books.google.com/books/download/Pet_Peeves-sample-pdf.acsm?id=Mm8-EQAAQBAJ&format=pdf&output=acs4_fulfillment_token&dl_type=sample&source=gbs_api"
+        },
+        "webReaderLink": "http://play.google.com/books/reader?id=Mm8-EQAAQBAJ&hl=&source=gbs_api",
+        "accessViewStatus": "SAMPLE",
+        "quoteSharingAllowed": false
+      },
+      "searchInfo": {
+        "textSnippet": "This This debut solo graphic novel from breakout author Nicole Goux explores the struggles of a young artist \u2013 haunted not only by debt and society, but by more sinister (though adorable) canine forces."
+      }
+    }
+  ]
+}
