@@ -1,0 +1,128 @@
+{
+  "kind": "books#volumes",
+  "totalItems": 2,
+  "items": [
+    {
+      "kind": "books#volume",
+      "id": "nRO29v38SsEC",
+      "etag": "pOsKDyvprKE",
+      "selfLink": "https://www.googleapis.com/books/v1/volumes/nRO29v38SsEC",
+      "volumeInfo": {
+        "title": "That old Cape magic.",
+        "authors": [
+          "Richard Russo"
+        ],
+        "publisher": "Random House Digital, Inc.",
+        "publishedDate": "2009",
+        "description": "Om zijn huwelijksproblemen op te lossen moet een vijftiger zijn hele leven en de waarden en normen waarnaar hij leeft, onder de loep nemen.",
+        "industryIdentifiers": [
+          {
+            "type": "ISBN_13",
+            "identifier": "9780307739940"
+          },
+          {
+            "type": "ISBN_10",
+            "identifier": "0307739945"
+          }
+        ],
+        "readingModes": {
+          "text": false,
+          "image": false
+        },
+        "pageCount": 274,
+        "printType": "BOOK",
+        "categories": [
+          "English fiction"
+        ],
+        "maturityRating": "NOT_MATURE",
+        "allowAnonLogging": false,
+        "contentVersion": "0.3.1.0.preview.0",
+        "panelizationSummary": {
+          "containsEpubBubbles": false,
+          "containsImageBubbles": false
+        },
+        "imageLinks": {
+          "smallThumbnail": "http://books.google.com/books/content?id=nRO29v38SsEC&printsec=frontcover&img=1&zoom=5&edge=curl&source=gbs_api",
+          "thumbnail": "http://books.google.com/books/content?id=nRO29v38SsEC&printsec=frontcover&img=1&zoom=1&edge=curl&source=gbs_api"
+        },
+        "language": "en",
+        "previewLink": "http://books.google.com/books?id=nRO29v38SsEC&printsec=frontcover&dq=intitle:%22That+Old+Cape+Magic%22+inauthor:%22Richard+Russo%22&hl=&cd=1&source=gbs_api",
+        "infoLink": "http://books.google.com/books?id=nRO29v38SsEC&dq=intitle:%22That+Old+Cape+Magic%22+inauthor:%22Richard+Russo%22&hl=&source=gbs_api",
+        "canonicalVolumeLink": "https://books.google.com/books/about/That_old_Cape_magic.html?hl=&id=nRO29v38SsEC"
+      },
+      "saleInfo": {
+        "country": "US",
+        "saleability": "NOT_FOR_SALE",
+        "isEbook": false
+      },
+      "accessInfo": {
+        "country": "US",
+        "viewability": "PARTIAL",
+        "embeddable": true,
+        "publicDomain": false,
+        "textToSpeechPermission": "ALLOWED",
+        "epub": {
+          "isAvailable": false
+        },
+        "pdf": {
+          "isAvailable": false
+        },
+        "webReaderLink": "http://play.google.com/books/reader?id=nRO29v38SsEC&hl=&source=gbs_api",
+        "accessViewStatus": "SAMPLE",
+        "quoteSharingAllowed": false
+      },
+      "searchInfo": {
+        "textSnippet": "Om zijn huwelijksproblemen op te lossen moet een vijftiger zijn hele leven en de waarden en normen waarnaar hij leeft, onder de loep nemen."
+      }
+    },
+    {
+      "kind": "books#volume",
+      "id": "q9ETjwEACAAJ",
+      "etag": "iVEw1m6oIPs",
+      "selfLink": "https://www.googleapis.com/books/v1/volumes/q9ETjwEACAAJ",
+      "volumeInfo": {
+        "title": "Adult Book Club Kit for Richard Russo's That Old Cape Magic",
+        "publishedDate": "2013",
+        "industryIdentifiers": [
+          {
+            "type": "OTHER",
+            "identifier": "OCLC:924500335"
+          }
+        ],
+        "readingModes": {
+          "text": false,
+          "image": false
+        },
+        "printType": "BOOK",
+        "maturityRating": "NOT_MATURE",
+        "allowAnonLogging": false,
+        "contentVersion": "preview-1.0.0",
+        "language": "en",
+        "previewLink": "http://books.google.com/books?id=q9ETjwEACAAJ&dq=intitle:%22That+Old+Cape+Magic%22+inauthor:%22Richard+Russo%22&hl=&cd=2&source=gbs_api",
+        "infoLink": "http://books.google.com/books?id=q9ETjwEACAAJ&dq=intitle:%22That+Old+Cape+Magic%22+inauthor:%22Richard+Russo%22&hl=&source=gbs_api",
+        "canonicalVolumeLink": "https://books.google.com/books/about/Adult_Book_Club_Kit_for_Richard_Russo_s.html?hl=&id=q9ETjwEACAAJ"
+      },
+      "saleInfo": {
+        "country": "US",
+        "saleability": "NOT_FOR_SALE",
+        "isEbook": false
+      },
+      "accessInfo": {
+        "country": "US",
+        "viewability": "NO_PAGES",
+        "embeddable": false,
+        "publicDomain": false,
+        "textToSpeechPermission": "ALLOWED",
+        "epub": {
+          "isAvailable": false
+        },
+        "pdf": {
+          "isAvailable": false
+        },
+        "webReaderLink": "http://play.google.com/books/reader?id=q9ETjwEACAAJ&hl=&source=gbs_api",
+        "accessViewStatus": "NONE",
+        "quoteSharingAllowed": false
+      }
+    }
+  ]
+}

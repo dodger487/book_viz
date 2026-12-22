@@ -3178,5 +3178,17 @@
     "pacing": "slow, character-focused",
     "themes": "creativity, financial struggle, companionship",
     "setting": "modern urban environment"
+  },
+  {
+    "slug": "that_old_cape_magic_richard_russo",
+    "title": "That Old Cape Magic",
+    "author": "Richard Russo",
+    "familiarity": "medium",
+    "clean_description": "A man in his fifties reflects on his life and marriage while grappling with personal and familial issues. As he revisits his past, he examines the values and norms that have shaped his identity. The narrative explores themes of love, regret, and the complexities of family relationships.",
+    "genre": "Literary Fiction",
+    "tone_and_style": "reflective, poignant, character-driven",
+    "pacing": "measured, introspective",
+    "themes": "marriage, self-discovery, family dynamics",
+    "setting": "Northeastern United States, contemporary"
   }
 ]
