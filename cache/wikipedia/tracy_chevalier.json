@@ -1,0 +1,49 @@
+{
+  "type": "standard",
+  "title": "Tracy Chevalier",
+  "displaytitle": "<span lang=\"en\" dir=\"ltr\"><span class=\"mw-page-title-main\">Tracy Chevalier</span></span>",
+  "namespace": {
+    "id": 0,
+    "text": ""
+  },
+  "wikibase_item": "Q232212",
+  "titles": {
+    "canonical": "Tracy_Chevalier",
+    "normalized": "Tracy Chevalier",
+    "display": "<span lang=\"en\" dir=\"ltr\"><span class=\"mw-page-title-main\">Tracy Chevalier</span></span>"
+  },
+  "pageid": 1106456,
+  "thumbnail": {
+    "source": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d9/Tracy_Chevalier_Unveiling_of_the_Sylvia_Townsend_Warner_Statue%2C_Dorchester_33.jpg/330px-Tracy_Chevalier_Unveiling_of_the_Sylvia_Townsend_Warner_Statue%2C_Dorchester_33.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+    "width": 330,
+    "height": 464
+  },
+  "originalimage": {
+    "source": "https://upload.wikimedia.org/wikipedia/commons/d/d9/Tracy_Chevalier_Unveiling_of_the_Sylvia_Townsend_Warner_Statue%2C_Dorchester_33.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
+    "width": 1458,
+    "height": 2048
+  },
+  "lang": "en",
+  "dir": "ltr",
+  "revision": "1376890919",
+  "tid": "4026d10e-b9e9-11f1-98e2-3cbbabbd65fd",
+  "timestamp": "2026-09-26T20:31:28Z",
+  "description": "American-British novelist (born 1962)",
+  "description_source": "local",
+  "content_urls": {
+    "desktop": {
+      "page": "https://en.wikipedia.org/wiki/Tracy_Chevalier",
+      "revisions": "https://en.wikipedia.org/wiki/Tracy_Chevalier?action=history",
+      "edit": "https://en.wikipedia.org/wiki/Tracy_Chevalier?action=edit",
+      "talk": "https://en.wikipedia.org/wiki/Talk:Tracy_Chevalier"
+    },
+    "mobile": {
+      "page": "https://en.wikipedia.org/wiki/Tracy_Chevalier",
+      "revisions": "https://en.wikipedia.org/wiki/Special:History/Tracy_Chevalier",
+      "edit": "https://en.wikipedia.org/wiki/Tracy_Chevalier?action=edit",
+      "talk": "https://en.wikipedia.org/wiki/Talk:Tracy_Chevalier"
+    }
+  },
+  "extract": "Tracy Rose Chevalier is an American-British novelist. She is best known for her second novel, Girl with a Pearl Earring, which was adapted as a 2003 film starring Scarlett Johansson and Colin Firth.",
+  "extract_html": "<p><b>Tracy Rose Chevalier</b> is an American-British novelist. She is best known for her second novel, <i>Girl with a Pearl Earring</i>, which was adapted as a 2003 film starring Scarlett Johansson and Colin Firth.</p>"
+}

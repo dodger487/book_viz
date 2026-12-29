@@ -1,0 +1,113 @@
+{
+  "numFound": 7,
+  "start": 0,
+  "numFoundExact": true,
+  "num_found": 7,
+  "documentation_url": "https://openlibrary.org/dev/docs/api/search",
+  "q": "",
+  "offset": null,
+  "docs": [
+    {
+      "author_key": [
+        "OL26745A"
+      ],
+      "author_name": [
+        "Tracy Chevalier"
+      ],
+      "cover_edition_key": "OL23243854M",
+      "cover_height": 813,
+      "cover_i": 8231875,
+      "cover_width": 567,
+      "ebook_access": "borrowable",
+      "edition_count": 47,
+      "first_publish_year": 1999,
+      "has_fulltext": true,
+      "ia": [
+        "lajeunefillealap0000chev",
+        "lajovendelaperla00chev",
+        "lajovendelaperla00chev",
+        "isbn_9780007705603",
+        "isbn_9780606206730",
+        "lajeunefillealap0000chev_z1f9",
+        "girlwithpearlear0000chev",
+        "girlwithpearlear2003chev",
+        "girlwithpearlear0000chev_q9d3",
+        "lajeunefillealap0000chev_p3h6",
+        "girlwithpearlear0000chev_j3o5",
+        "girlwithpearlear00chev",
+        "girlwithpearlear00chev",
+        "girlwithpearlear0000chev_c0p4",
+        "girlwithpearlea000chev"
+      ],
+      "ia_collection": [
+        "California-State-Suggested-Reading",
+        "americana",
+        "books",
+        "delawarecountydistrictlibrary",
+        "inlibrary",
+        "internetarchivebooks",
+        "johnshopkins-ol",
+        "library_of_atlantis",
+        "openlibrary-d-ol",
+        "printdisabled",
+        "randolph-macon-college-ol",
+        "stmaryscountylibrary",
+        "universityofarizona-ol",
+        "uslprototype"
+      ],
+      "key": "/works/OL456231W",
+      "language": [
+        "eng",
+        "ger",
+        "vie",
+        "spa",
+        "chi",
+        "fre"
+      ],
+      "lending_edition_s": "OL29548685M",
+      "lending_identifier_s": "lajeunefillealap0000chev",
+      "public_scan_b": false,
+      "title": "Girl with a Pearl Earring"
+    },
+    {
+      "author_key": [
+        "OL26745A"
+      ],
+      "author_name": [
+        "Tracy Chevalier"
+      ],
+      "cover_edition_key": "OL8839543M",
+      "cover_i": 968833,
+      "ebook_access": "no_ebook",
+      "edition_count": 1,
+      "first_publish_year": 2002,
+      "has_fulltext": false,
+      "key": "/works/OL456220W",
+      "language": [
+        "fre"
+      ],
+      "public_scan_b": false,
+      "title": "Girl with a Pearl Earring"
+    },
+    {
+      "author_key": [
+        "OL26745A"
+      ],
+      "author_name": [
+        "Tracy Chevalier"
+      ],
+      "cover_edition_key": "OL7591032M",
+      "cover_i": 297356,
+      "ebook_access": "no_ebook",
+      "edition_count": 1,
+      "first_publish_year": 2003,
+      "has_fulltext": false,
+      "key": "/works/OL456215W",
+      "language": [
+        "eng"
+      ],
+      "public_scan_b": false,
+      "title": "Girl with a Pearl Earring (movie tie-in edition)"
+    }
+  ]
+}

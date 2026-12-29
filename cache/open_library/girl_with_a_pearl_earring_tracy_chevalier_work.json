@@ -1,0 +1,105 @@
+{
+  "description": {
+    "type": "/type/text",
+    "value": "This book \"centres on Vermeer's prosperous household in Delft in the 1660s. The appointment of the quiet, perceptive heroine of the novel, the servant Griet, gradually throws the household into turmoil as Vermeer and Griet become increasingly intimate, an increasingly tense situation that culminates in her working for Vermeer as his assistant, and ultimately sitting for him as a model. Chevalier deliberately cultivates a limpid, painstakingly observed style in homage to Vermeer, and the complex domestic tensions of the Vermeer household are vividly evoked, from the jealous, vain, young wife to the wise, taciturn mother-in-law. At times the relationship between servant and master seems a little anachronistic, but Girl with a Pearl Earring does contain a final delicious twist in its tail.\"--Product description."
+  },
+  "title": "Girl with a Pearl Earring",
+  "covers": [
+    8231875,
+    362063,
+    5338882,
+    1378,
+    6791513,
+    1047747,
+    6922971,
+    10138897,
+    10395439
+  ],
+  "subject_places": [
+    "Delft (Netherlands)",
+    "Netherlands",
+    "Pa\u00edses Bajos",
+    "Delft"
+  ],
+  "subjects": [
+    "Artists' models",
+    "Artists' models in fiction",
+    "Social life and customs",
+    "Open Library Staff Picks",
+    "Fiction",
+    "Vermeer, Johannes, in fiction",
+    "Women household employees in fiction",
+    "Women domestics in fiction",
+    "Historical Fiction",
+    "Netherlands in fiction",
+    "Women household employees",
+    "Women domestics",
+    "Vermeer, Johannes, -- 1632-1675 -- Fiction",
+    "Vermeer, Johannes, 1632-1675 -- Fiction",
+    "Artists' models -- Fiction",
+    "Women domestics -- Fiction",
+    "Delft (Netherlands) -- Fiction",
+    "Netherlands -- Social life and customs -- 17th century -- Fiction",
+    "Manners and customs",
+    "Reading Level-Grade 7",
+    "Reading Level-Grade 9",
+    "Reading Level-Grade 8",
+    "Reading Level-Grade 11",
+    "Reading Level-Grade 10",
+    "Reading Level-Grade 12",
+    "Fiction, historical",
+    "Netherlands, fiction",
+    "Artists, fiction",
+    "Fiction, biographical",
+    "Roman d'amour",
+    "Dix-septi\u00e8me si\u00e8cle",
+    "Roman",
+    "Peinture",
+    "Women",
+    "Biographical fiction",
+    "Fiction, historical, general",
+    "Vida social y costumbres",
+    "Servicio dom\u00e9stico",
+    "Modelos (Arte)",
+    "Novela",
+    "Sk\u00f6nlitteratur",
+    "Vardagsliv och traditioner",
+    "Romans, nouvelles"
+  ],
+  "subject_people": [
+    "Johannes Vermeer (1632-1675)",
+    "Johannes Vermeer"
+  ],
+  "key": "/works/OL456231W",
+  "authors": [
+    {
+      "author": {
+        "key": "/authors/OL26745A"
+      },
+      "type": {
+        "key": "/type/author_role"
+      }
+    }
+  ],
+  "subject_times": [
+    "17th century",
+    "Siglo 17",
+    "1600-talet"
+  ],
+  "type": {
+    "key": "/type/work"
+  },
+  "genres": [
+    "/tags/OL170T"
+  ],
+  "latest_revision": 33,
+  "revision": 33,
+  "created": {
+    "type": "/type/datetime",
+    "value": "2009-12-08T02:27:57.446968"
+  },
+  "last_modified": {
+    "type": "/type/datetime",
+    "value": "2026-08-30T13:38:47.985132"
+  }
+}
